@@ -1,0 +1,2 @@
+"""StatTrack local analytics prototype."""
+
